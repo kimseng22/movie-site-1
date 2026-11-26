@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="km" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Ya - Premium Movies</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Admin Ya</a>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">
+        <span class="icon-sun">☀️</span>
+        <span class="icon-moon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ PAGE: DETAIL ============ -->
+  <main id="pageDetail" class="fade-in">
+    <section class="section">
+      <div class="container">
+        <div class="detail-header">
+          <img id="detailPoster" class="detail-poster" src="" alt="poster" />
+          <div class="detail-info">
+            <h1 id="detailTitle"></h1>
+            <p class="detail-meta" id="detailMeta"></p>
+            <p class="detail-desc" id="detailDesc"></p>
+            <div class="premium-badge">💎 Premium Content</div>
+          </div>
+        </div>
+        <h2 class="section-title">Episodes</h2>
+        <div class="episode-list" id="episodeList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PAGE: PLAYER ============ -->
+  <main id="pagePlayer" style="display:none;" class="fade-in">
+    <section class="section">
+      <div class="container">
+        <button class="back-btn" id="backToDetail">← Back to Episodes</button>
+        <div class="player-header">
+          <h2 id="playerTitle"></h2>
+          <p id="playerSub" class="detail-meta"></p>
+        </div>
+        <div class="video-wrap big">
+          <video id="playerVideo" controls controlsList="nodownload" oncontextmenu="return false;" playsinline preload="metadata">
+            <source id="videoSource" src="" type="video/mp4" />
+          </video>
+        </div>
+        <div class="ep-nav">
+          <button id="prevEp" class="ep-nav-btn">← Previous</button>
+          <button id="nextEp" class="ep-nav-btn">Next →</button>
+        </div>
+        <h3 class="section-title" style="font-size:1.1rem;margin-top:32px;">All Episodes</h3>
+        <div class="episode-list small" id="playerEpisodeList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ MODAL: ACCESS CODE (សុំលេខកូដពី Admin) ============ -->
+  <div id="paywallModal" class="modal-overlay">
+    <div class="modal-content pop-in">
+      <h2>🔒 ភាពយន្តពិសេស</h2>
+      <p style="margin-bottom: 20px;">
+        ដើម្បីមើលភាគនេះ សូមចូលរួម Telegram Group ដើម្បីបង់លុយ និងសុំលេខកូដពី Admin។
+      </p>
+      
+      <!-- ប៊ូតុងទៅកាន់ Telegram Group -->
+      <a href="https://t.me/+sf0fhiqZPOA1MDM1" target="_blank" class="btn-primary w-100" style="display: block; text-align: center; text-decoration: none; margin-bottom: 16px;">
+        📩 ចូលរួម Telegram Group (បង់លុយ & សុំលេខកូដ)
+      </a>
+      
+      <div class="divider">បើបង់លុយរួចហើយ សូមបញ្ចូលលេខកូដ</div>
+
+      <input type="text" id="accessCodeInput" placeholder="បញ្ចូលលេខកូដនៅទីនេះ..." autocomplete="off" />
+      
+      <button id="verifyCodeBtn" class="btn-primary w-100" style="margin-top: 12px;">
+        ផ្ទៀងផ្ទាត់ និងចូលមើល
+      </button>
+      
+      <button id="closeModalBtn" class="btn-text" style="margin-top: 20px;">ចាកចេញ</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Admin Ya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
